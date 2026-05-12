@@ -24,6 +24,27 @@ The application leverages a sophisticated "Deep Ocean" glassmorphism design syst
 ### Clinician Omni-View
 *   **Patient Dashboard:** A comprehensive overview of patient progress, including calculated risk scores and recent vitals trends.
 
+## 🧠 Clinical Use Cases & Algorithms
+
+The platform is driven by several backend and frontend logic engines designed to simulate a real-world digital therapeutics product:
+
+### 1. Risk Vectoring Engine (`src/lib/risk-engine.ts`)
+Calculates a real-time relapse risk score (0-100) using a weighted algorithm based on the last 7 days of patient vitals:
+*   **Stress (25%):** High stress heavily impacts the risk score.
+*   **Sleep Quality (25%):** Poor sleep compounds emotional instability.
+*   **Cravings (30%):** The strongest predictor of immediate relapse risk.
+*   **Routine Disruption (20%):** Lack of structure often precedes behavioral relapse.
+*   *(Provides status badges: Low, Medium, High, or Critical Risk)*
+
+### 2. Distortion Catcher Algorithm
+During check-ins, the AI agent uses targeted prompt engineering to detect specific CBT cognitive distortions (e.g., *Catastrophizing, All-or-Nothing Thinking, Emotional Reasoning*). The system automatically tags the patient's timeline with these distortions so clinicians can address them in therapy.
+
+### 3. Vitals Extraction Pipeline
+The "Anchor AI" chat doesn't just offer conversation; it acts as a data intake mechanism. It is designed to seamlessly extract clinical metrics (Mood 1-10, Sleep Hours, Trigger identification) from natural language conversations and log them directly into the patient's record.
+
+### 4. Relapse Simulation Scoring (Resilience Forge)
+Simulates high-risk environments (e.g., a stressful job interview, an old friend offering a drink). The system grades the patient's typed response on boundary-setting efficacy and assigns a Resilience Score, providing immediate DBT-informed feedback (e.g., suggesting the DEAR MAN technique).
+
 ## 🛠️ Technology Stack
 
 *   **Framework:** [Next.js 14+](https://nextjs.org/) (App Router)
