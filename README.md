@@ -10,40 +10,43 @@ Project Navigator is an advanced Next.js web application built as an internship 
 
 The application leverages a sophisticated "Deep Ocean" glassmorphism design system to deliver a visually stunning, premium experience that builds trust and engagement.
 
-## 🚀 Key Features
+## 🚀 Features & Clinical Use Cases
 
-### Patient Portal
-*   **Sobriety Streak Tracker:** An animated counter with milestone badges (Day 1 to 1 Year) and motivational messaging.
-*   **Daily Check-in & Anchor AI:** A daily prompt linking to "Anchor AI," a real-time CBT/DBT copilot that tracks vitals (sleep, stress, cravings) and detects cognitive distortions.
-*   **Mood Heatmap Calendar:** A GitHub-contribution-style calendar providing a 35-day visual history of emotional patterns, clickable for detailed daily vital breakdowns.
-*   **Recovery Journal:** A guided journaling tool with structured CBT prompts (Gratitude, Reflection, Coping, Self-Compassion) and mood before/after tracking.
-*   **Support Network:** One-tap emergency contacts and 24/7 crisis lines (988, SAMHSA) for immediate intervention.
-*   **Immersive Crisis Mode:** A standalone, full-screen `/breathe` route with 4-7-8 breathing animations, calming affirmations, and direct hotlines, designed to reduce cognitive load during panic.
-*   **Resilience Forge:** An AI-driven relapse scenario simulator where users practice navigating triggers (e.g., family conflict, peer pressure) in a safe environment.
+### 🛡️ Patient Portal (Digital Therapeutics)
 
-### Clinician Omni-View
-*   **Patient Dashboard:** A comprehensive overview of patient progress, including calculated risk scores and recent vitals trends.
+**1. Anchor AI: The Real-Time CBT/DBT Copilot**
+*   **Feature:** A conversational AI interface that patients engage with for daily check-ins.
+*   **Clinical Use Case (Vitals Extraction & Distortion Catching):** Rather than filling out sterile medical forms, patients chat naturally with an empathetic AI. The system runs background NLP prompts to extract hidden clinical metrics (sleep quality, craving intensity, stress) and automatically tags cognitive distortions (like *Catastrophizing* or *All-or-Nothing Thinking*) to alert the clinician.
 
-## 🧠 Clinical Use Cases & Algorithms
+**2. Resilience Forge: Relapse Scenario Simulator**
+*   **Feature:** An interactive simulator that places the patient in high-risk environments (e.g., a stressful job interview, an old friend offering a drink at a bar).
+*   **Clinical Use Case (Inoculation Training & Scoring):** Patients practice boundary-setting in a safe, low-stakes environment. The system analyzes their typed responses and assigns a "Resilience Score," offering immediate, DBT-informed feedback (such as utilizing the *DEAR MAN* communication technique).
 
-The platform is driven by several backend and frontend logic engines designed to simulate a real-world digital therapeutics product:
+**3. Immersive Crisis Mitigation Mode (`/breathe`)**
+*   **Feature:** A distraction-free, full-screen breathing module accessible from anywhere in the app via a prominent "Crisis? Breathe Now" button.
+*   **Clinical Use Case (Panic Downregulation):** When a patient is experiencing extreme cravings or panic, cognitive load must be minimized. This route strips away all navigation menus, offering a guided 4-7-8 breathing animation, grounding affirmations, and one-tap emergency dialing to prevent immediate relapse.
 
-### 1. Risk Vectoring Engine (`src/lib/risk-engine.ts`)
-Calculates a real-time relapse risk score (0-100) using a weighted algorithm based on the last 7 days of patient vitals:
-*   **Stress (25%):** High stress heavily impacts the risk score.
-*   **Sleep Quality (25%):** Poor sleep compounds emotional instability.
-*   **Cravings (30%):** The strongest predictor of immediate relapse risk.
-*   **Routine Disruption (20%):** Lack of structure often precedes behavioral relapse.
-*   *(Provides status badges: Low, Medium, High, or Critical Risk)*
+**4. Clinical Sobriety & Milestone Tracker**
+*   **Feature:** An animated day-counter that tracks continuous sobriety, complete with milestone badges (Day 1, 1 Week, 1 Month, up to 1 Year) and progress bars.
+*   **Clinical Use Case (Dopaminergic Reward):** Visualizing progress leverages the brain's reward system. By emphasizing the progress toward the *next* upcoming milestone rather than just the total days, the app keeps patients motivated during the difficult early stages of neuroplastic healing.
 
-### 2. Distortion Catcher Algorithm
-During check-ins, the AI agent uses targeted prompt engineering to detect specific CBT cognitive distortions (e.g., *Catastrophizing, All-or-Nothing Thinking, Emotional Reasoning*). The system automatically tags the patient's timeline with these distortions so clinicians can address them in therapy.
+**5. Mood Heatmap Analytics**
+*   **Feature:** A GitHub-style contribution calendar displaying 35 days of emotional data, color-coded from "Great" (green) to "Crisis" (red). Clicking a day reveals detailed ring gauges for stress, sleep, and cravings.
+*   **Clinical Use Case (Pattern Recognition):** Patients and clinicians can instantly spot macro-trends (e.g., "Mondays always trigger high cravings"). This turns abstract feelings into concrete data, validating the patient's experience and guiding therapy sessions.
 
-### 3. Vitals Extraction Pipeline
-The "Anchor AI" chat doesn't just offer conversation; it acts as a data intake mechanism. It is designed to seamlessly extract clinical metrics (Mood 1-10, Sleep Hours, Trigger identification) from natural language conversations and log them directly into the patient's record.
+**6. CBT-Guided Recovery Journal**
+*   **Feature:** A journaling space offering randomized, clinical prompts across four categories: Gratitude, Reflection, Coping, and Self-Compassion. It enforces tracking mood on a 1-10 scale before and after writing.
+*   **Clinical Use Case (Cognitive Restructuring):** Journaling is a core component of CBT. By logging "Mood Before" and "Mood After", the application actively proves to the patient that the coping mechanism is working, reinforcing positive psychological habits.
 
-### 4. Relapse Simulation Scoring (Resilience Forge)
-Simulates high-risk environments (e.g., a stressful job interview, an old friend offering a drink). The system grades the patient's typed response on boundary-setting efficacy and assigns a Resilience Score, providing immediate DBT-informed feedback (e.g., suggesting the DEAR MAN technique).
+**7. Emergency Support Network**
+*   **Feature:** A curated list of personal contacts (Therapist, Sponsor, Family) and national hotlines.
+*   **Clinical Use Case (Crisis Accessibility):** In a moment of severe distress, fumbling through a phone's contacts is dangerous. This feature provides one-tap call/text access to the patient's exact safety net.
+
+### 🩺 Clinician Omni-View (Provider Tooling)
+
+**1. Risk Vectoring Engine & Triage Dashboard**
+*   **Feature:** A master dashboard sorting patients by their immediate relapse risk, showing trend lines and identified cognitive distortions.
+*   **Clinical Use Case (Proactive Intervention):** Instead of waiting for a weekly appointment, clinicians see a real-time risk score (0-100). The underlying algorithm weights recent vitals heavily: Cravings (30%), Stress (25%), Sleep (25%), and Routine Disruption (20%). This allows providers to proactively reach out to patients who are entering the "Critical Risk" zone *before* a relapse occurs.
 
 ## 🛠️ Technology Stack
 
