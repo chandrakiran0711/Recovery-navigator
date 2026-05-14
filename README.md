@@ -10,6 +10,16 @@ Project Navigator is an advanced Next.js web application built as an internship 
 
 The application leverages a sophisticated "Deep Ocean" glassmorphism design system to deliver a visually stunning, premium experience that builds trust and engagement.
 
+## 🎥 Demo
+
+See the platform in action:
+
+**Patient Dashboard & Core Features**
+![Patient Dashboard Demo](./public/demo/patient_dashboard_demo.webp)
+
+**Clinician View & Resilience Forge**
+![Clinician & Forge Demo](./public/demo/features_forge_clinician.webp)
+
 ## 🚀 Features & Clinical Use Cases
 
 ### 🛡️ Patient Portal (Digital Therapeutics)

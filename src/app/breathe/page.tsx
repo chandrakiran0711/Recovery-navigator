@@ -58,15 +58,21 @@ export default function BreathePage() {
         style={{ backgroundColor: `${currentPhase.color}15` }}
       />
       {/* Subtle stars */}
-      {[...Array(20)].map((_, i) => (
-        <motion.div
-          key={i}
-          className="absolute w-0.5 h-0.5 bg-white/20 rounded-full"
-          animate={{ opacity: [0.1, 0.5, 0.1] }}
-          transition={{ duration: 2 + Math.random() * 3, repeat: Infinity, delay: Math.random() * 3 }}
-          style={{ left: `${Math.random() * 100}%`, top: `${Math.random() * 100}%` }}
-        />
-      ))}
+      {[...Array(20)].map((_, i) => {
+        const rand1 = (i * 11) % 10 / 10;
+        const rand2 = (i * 13) % 10 / 10;
+        const rand3 = (i * 17) % 10 / 10;
+        const rand4 = (i * 19) % 10 / 10;
+        return (
+          <motion.div
+            key={i}
+            className="absolute w-0.5 h-0.5 bg-white/20 rounded-full"
+            animate={{ opacity: [0.1, 0.5, 0.1] }}
+            transition={{ duration: 2 + rand1 * 3, repeat: Infinity, delay: rand2 * 3 }}
+            style={{ left: `${rand3 * 100}%`, top: `${rand4 * 100}%` }}
+          />
+        );
+      })}
 
       {/* Back Button */}
       <Link

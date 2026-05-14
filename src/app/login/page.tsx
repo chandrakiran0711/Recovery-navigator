@@ -82,26 +82,32 @@ export default function LoginPage() {
       <div className="absolute bottom-[-30%] right-[-15%] w-[60%] h-[60%] bg-indigo-500/10 blur-[150px] rounded-full pointer-events-none" />
 
       {/* Floating particles */}
-      {[...Array(5)].map((_, i) => (
-        <motion.div
-          key={i}
-          className="absolute w-1 h-1 bg-sky-400/30 rounded-full"
-          animate={{
-            y: [0, -100, 0],
-            x: [0, Math.random() * 50 - 25, 0],
-            opacity: [0, 0.6, 0],
-          }}
-          transition={{
-            duration: 4 + Math.random() * 3,
-            repeat: Infinity,
-            delay: i * 0.8,
-          }}
-          style={{
-            left: `${20 + i * 15}%`,
-            top: `${60 + Math.random() * 20}%`,
-          }}
-        />
-      ))}
+      {[...Array(5)].map((_, i) => {
+        const rand1 = (i * 13) % 10 / 10;
+        const rand2 = (i * 17) % 10 / 10;
+        const rand3 = (i * 23) % 10 / 10;
+        
+        return (
+          <motion.div
+            key={i}
+            className="absolute w-1 h-1 bg-sky-400/30 rounded-full"
+            animate={{
+              y: [0, -100, 0],
+              x: [0, rand1 * 50 - 25, 0],
+              opacity: [0, 0.6, 0],
+            }}
+            transition={{
+              duration: 4 + rand2 * 3,
+              repeat: Infinity,
+              delay: i * 0.8,
+            }}
+            style={{
+              left: `${20 + i * 15}%`,
+              top: `${60 + rand3 * 20}%`,
+            }}
+          />
+        );
+      })}
 
       {/* Main Card */}
       <motion.div
