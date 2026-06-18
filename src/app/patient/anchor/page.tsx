@@ -97,7 +97,7 @@ export default function AnchorAIPage() {
   ]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [latestVitals, setLatestVitals] = useState<Message["metadata"]>(null);
+  const [latestVitals, setLatestVitals] = useState<Message["metadata"] | null>(null);
   const [showCrisis, setShowCrisis] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
 
